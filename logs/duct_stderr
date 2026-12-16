@@ -1,0 +1,78 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:38:23,779 [    INFO] Validating 46 files
+2026-12-16 02:38:32,748 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:32,765 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:32,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:32,860 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:32,864 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:33,008 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:33,042 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:33,215 [    INFO] [1/46] sub-r-23-03-31/sub-r-23-03-31_ses-r-23-03-31-Zstack-down_image.nwb: 1 issue
+2026-12-16 02:38:33,252 [    INFO] [2/46] sub-r-23-03-31/sub-r-23-03-31_ses-r-23-03-31-Zstack-up_image.nwb: 1 issue
+2026-12-16 02:38:33,293 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:38:33,460 [    INFO] [3/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Zstack-002_image.nwb: 1 issue
+2026-12-16 02:38:33,472 [    INFO] [4/46] sub-r-23-03-31/sub-r-23-03-31_ses-r-23-03-31-particles-down-64min_image.nwb: OK
+2026-12-16 02:38:33,475 [    INFO] [5/46] sub-m-20210527-PTV-BPN/sub-m-20210527-PTV-BPN_ses-m-20210527-PTV-BPN-1-Normal-Pressure-particles-up_image.nwb: OK
+2026-12-16 02:38:33,561 [    INFO] [6/46] sub-r-23-03-31/sub-r-23-03-31_ses-r-23-03-31-particles-up2-50min_image.nwb: OK
+2026-12-16 02:38:33,706 [    INFO] [7/46] sub-r-23-03-31/sub-r-23-03-31_ses-r-23-03-31-particles-up-33min_image.nwb: OK
+2026-12-16 02:38:33,939 [    INFO] [8/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles_image.nwb: OK
+2026-12-16 02:38:35,246 [    INFO] [9/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Zstack-001_image.nwb: 1 issue
+2026-12-16 02:38:35,286 [    INFO] [10/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles-later-001_image.nwb: OK
+2026-12-16 02:38:35,396 [    INFO] [11/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles-later-002_image.nwb: OK
+2026-12-16 02:38:35,712 [    INFO] [12/46] sub-r-24-07-31/sub-r-24-07-31_ses-r-24-07-31-Zstack-downstream2_image.nwb: 1 issue
+2026-12-16 02:38:35,745 [    INFO] [13/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles-later_image.nwb: OK
+2026-12-16 02:38:35,824 [    INFO] [14/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles-002_image.nwb: OK
+2026-12-16 02:38:35,883 [    INFO] [15/46] sub-r-24-05-05/sub-r-24-05-05_ses-r-24-05-05-Particles-001_image.nwb: OK
+2026-12-16 02:38:36,122 [    INFO] [16/46] sub-r-24-07-31/sub-r-24-07-31_ses-r-24-07-31-particles-downstream_image.nwb: OK
+2026-12-16 02:38:36,893 [    INFO] [17/46] sub-r-24-07-31/sub-r-24-07-31_ses-r-24-07-31-Zstack-upstream_image.nwb: 1 issue
+2026-12-16 02:38:37,455 [    INFO] [18/46] sub-r-24-07-31/sub-r-24-07-31_ses-r-24-07-31-particles-upstream-001_image.nwb: OK
+2026-12-16 02:38:37,671 [    INFO] [19/46] sub-r-24-07-31/sub-r-24-07-31_ses-r-24-07-31-particles-downstream-001_image.nwb: OK
+2026-12-16 02:38:37,709 [    INFO] [20/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-5-Zstack-up_image.nwb: 1 issue
+2026-12-16 02:38:38,075 [    INFO] [21/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-7-Zstack-down_image.nwb: 1 issue
+2026-12-16 02:38:38,415 [    INFO] [22/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-6-particles-up-001_image.nwb: OK
+2026-12-16 02:38:38,667 [    INFO] [23/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-3-particles-down_image.nwb: OK
+2026-12-16 02:38:38,804 [    INFO] [24/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-2-particles-up_image.nwb: OK
+2026-12-16 02:38:39,253 [    INFO] [25/46] sub-r-22-08-26-rat4/sub-r-22-08-26-rat4_ses-r-22-08-26-rat4-8-Particles-down-001_image.nwb: OK
+2026-12-16 02:38:39,469 [    INFO] [26/46] sub-r-24-04-28/sub-r-24-04-28_ses-r-24-04-28-Zstack-art1-bright_image.nwb: 1 issue
+2026-12-16 02:38:40,078 [    INFO] [27/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-particles-art2-down-79min_image.nwb: 1 issue
+2026-12-16 02:38:40,115 [    INFO] [28/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-particles-art1-up-101min_image.nwb: 1 issue
+2026-12-16 02:38:40,139 [    INFO] [29/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-zstack-art2-up-97min_image.nwb: 1 issue
+2026-12-16 02:38:40,287 [    INFO] [30/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-zstack-art2-down-92min_image.nwb: 1 issue
+2026-12-16 02:38:40,850 [    INFO] [31/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-zstack-art1-up-118min-001_image.nwb: 1 issue
+2026-12-16 02:38:41,020 [    INFO] [32/46] sub-r-22-07-06-rat2/sub-r-22-07-06-rat2_ses-r-22-07-06-rat2-zstasck-up-1x_image.nwb: 1 issue
+2026-12-16 02:38:41,332 [    INFO] [33/46] sub-r-22-07-06-rat2/sub-r-22-07-06-rat2_ses-r-22-07-06-rat2-Particles-up-1x-001_image.nwb: OK
+2026-12-16 02:38:41,391 [    INFO] [34/46] sub-r-23-09-05/sub-r-23-09-05_ses-r-23-09-05-particles-art2-up-65min_image.nwb: 1 issue
+2026-12-16 02:38:42,152 [    INFO] [35/46] sub-r-22-07-06-rat2/sub-r-22-07-06-rat2_ses-r-22-07-06-rat2-Particles-down-2x_image.nwb: OK
+2026-12-16 02:38:42,364 [    INFO] [36/46] sub-r-22-07-06-rat2/sub-r-22-07-06-rat2_ses-r-22-07-06-rat2-Particles-up-2x-001_image.nwb: OK
+2026-12-16 02:38:42,529 [    INFO] [37/46] sub-r-22-07-06-rat2/sub-r-22-07-06-rat2_ses-r-22-07-06-rat2-Particles-up-1x_image.nwb: OK
+2026-12-16 02:38:42,961 [    INFO] [38/46] sub-r-23-09-25/sub-r-23-09-25_ses-r-23-09-25-particles-art1-up-58min_image.nwb: OK
+2026-12-16 02:38:43,135 [    INFO] [39/46] sub-r-23-09-25/sub-r-23-09-25_ses-r-23-09-25-zstack-art1-down-80min_image.nwb: 1 issue
+2026-12-16 02:38:43,374 [    INFO] [40/46] sub-r-23-09-25/sub-r-23-09-25_ses-r-23-09-25-zstack-art1-up-68min_image.nwb: 1 issue
+2026-12-16 02:38:43,469 [    INFO] [41/46] sub-r-24-07-31-rat2/sub-r-24-07-31-rat2_ses-r-24-07-31-rat2-zstack-upstream_image.nwb: 1 issue
+2026-12-16 02:38:44,026 [    INFO] [42/46] sub-r-24-07-31-rat2/sub-r-24-07-31-rat2_ses-r-24-07-31-rat2-zstack-downstream-bifu_image.nwb: 1 issue
+2026-12-16 02:38:44,067 [    INFO] [43/46] sub-r-24-07-31-rat2/sub-r-24-07-31-rat2_ses-r-24-07-31-rat2-particles-downstream_image.nwb: OK
+2026-12-16 02:38:44,126 [    INFO] [44/46] sub-r-23-09-25/sub-r-23-09-25_ses-r-23-09-25-particles-art1-down-71min_image.nwb: OK
+2026-12-16 02:38:44,446 [    INFO] [45/46] sub-r-24-07-31-rat2/sub-r-24-07-31-rat2_ses-r-24-07-31-rat2-particles-downstream-001_image.nwb: OK
+2026-12-16 02:38:45,082 [    INFO] [46/46] sub-r-24-07-31-rat2/sub-r-24-07-31-rat2_ses-r-24-07-31-rat2-particles-downstream-bifu_image.nwb: OK
+2026-12-16 02:38:46,104 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 66
+By severity:
+  WARNING: 20
+  INFO: 46
+By validator:
+  dandi: 46
+  nwbinspector: 20
+By standard:
+  DANDI-LAYOUT: 46
+  N/A: 20
+2026-12-16 02:38:46,105 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.38.21Z-3990.log
+2026-12-16 02:38:46,702 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.38.46Z-15641.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
